@@ -1,15 +1,15 @@
 {
-  "train_rows": 7316,
-  "test_rows": 1829,
+  "train_rows": 15771,
+  "test_rows": 3943,
   "baseline": {
-    "mae_s": 51.4,
-    "p90_abs_s": 99.0
+    "mae_s": 35.0,
+    "p90_abs_s": 80.0
   },
   "model": {
-    "mae_s": 43.4,
-    "p90_abs_s": 89.6
+    "mae_s": 34.7,
+    "p90_abs_s": 72.1
   },
-  "gain_vs_baseline_pct": 15.6,
+  "gain_vs_baseline_pct": 0.9,
   "features": [
     "distance_m",
     "hour_local",
