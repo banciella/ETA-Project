@@ -14,8 +14,6 @@
   <img src="docs/sao_paulo_respirando_capa.png" alt="Mapa de hexágonos com a velocidade média dos ônibus em São Paulo" width="420">
 </p>
 
-> 🎬 **Vídeo do resultado:** [`docs/sao_paulo_respirando_legendado.mp4`](docs/sao_paulo_respirando_legendado.mp4)
-
 ---
 
 ## 📑 Sumário
