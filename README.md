@@ -154,7 +154,7 @@ ETA_Project/
 
 | Quero... | Vá para |
 |---|---|
-| 👀 Entender o projeto em 1 minuto | O [vídeo](Data-Engineer-Root/docs/sao_paulo_respirando_legendado.mp4) e os [resultados](#-principais-resultados) |
+| 👀 Entender o projeto em 1 minuto | O [vídeo](https://github.com/user-attachments/assets/a294ffa4-6ef6-43a2-9162-baf5f832d229) e os [resultados](#-principais-resultados) |
 | 🛠️ Rodar o pipeline no meu computador | [Manual de uso do Data-Engineer-Root](Data-Engineer-Root/README.md) |
 | 🧠 Ver as decisões técnicas | [Data-Engineer-Root/README.md → Decisões técnicas](Data-Engineer-Root/README.md) |
 | 🤖 Ver a parte com agentes de IA | README da pasta dos agentes |
